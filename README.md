@@ -38,4 +38,7 @@ Versions in the ten-seed run of notebook 01: torch 2.11.0, lightgbm 4.6.0, numpy
 ## Known limits
 - The forecasts in `data/` come from shorter training than the ten-seed runs.
 - If NASA POWER cannot be reached, scripts 03, 04 and 08 use simulated solar output. Figures 6 and 7 in the paper were made that way.
-- `results/ten_seed_robustness_run/` holds the output of notebook 11, except `forecasts_all_seeds.pkl` (30 MB), which the notebook makes again. The feeder loads are split into two files. `results/checks/robustness_summary_ten_seeds.csv` is a rounded copy of `robustness_summary.csv`, and `grid_load_one_seed.npz` belongs to an earlier one-seed version.
+- `results/ten_seed_robustness_run/` holds the output of notebook 11. The forecasts of all ten seeds are split into parts in `forecasts_all_seeds/`; join them with `cat forecasts_all_seeds.pkl.xz.part* | xz -d > forecasts_all_seeds.pkl`. The feeder loads are split into two files. `results/checks/robustness_summary_ten_seeds.csv` is a rounded copy of `robustness_summary.csv`, and `grid_load_one_seed.npz` belongs to an earlier one-seed version.
+
+## Licence
+The code is under the MIT licence (see `LICENSE`). The public demand records keep their own licences.
