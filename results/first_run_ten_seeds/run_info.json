@@ -1,0 +1,42 @@
+{
+ "config": {
+  "seeds": 10,
+  "stress_seeds": 3,
+  "pgd_steps": 20,
+  "epochs": 60,
+  "gbm_trees": 300,
+  "train_zones": 200,
+  "players_B": 25,
+  "T": 8,
+  "L": 21,
+  "alpha": 0.1,
+  "gamma": 0.03,
+  "window": 60,
+  "beta": 1.2,
+  "delta": 0.4,
+  "pen": 1.0,
+  "salvage": 0.35,
+  "pv_share": 0.3,
+  "batt_share": 0.2,
+  "tz_A": "America/Chicago",
+  "x_min": 0.6,
+  "x_max": 1.5,
+  "eta": 0.95,
+  "kappa": 0.05
+ },
+ "mode": "full",
+ "provenance": {
+  "workplace": "GitHub speegled/fosdata::ecars",
+  "urban": "GitHub IntelligentSystemsLab/UrbanEV",
+  "pv_chicago": "NASA POWER hourly GHI at (41.88, -87.63)",
+  "pv_shenzhen": "NASA POWER hourly GHI at (22.54, 114.06)"
+ },
+ "device": "cuda",
+ "minutes": 94.08344263633093,
+ "versions": {
+  "torch": "2.11.0+cu130",
+  "lightgbm": "4.6.0",
+  "numpy": "2.1.3",
+  "pandas": "2.3.3"
+ }
+}

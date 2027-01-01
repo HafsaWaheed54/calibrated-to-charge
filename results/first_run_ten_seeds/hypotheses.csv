@@ -1,0 +1,17 @@
+case,claim,supported,evidence
+Workplace,"H1  ACI within 3 points of the 90% target, raw quantiles under-cover by more than 3",yes,ACI 90.4%; Raw quantiles 81.6%; Split CQR 90.5%
+Workplace,H2  CG-ACI vs Point forecast: less unmet demand and smaller worst-10% gap,yes,"unmet 9.0% vs 33.8%, worst gap -240 vs -434, mean profit +41.6 points (Holm p=2.69e-15)"
+Workplace,H2  CG-ACI vs Q-learning (point): less unmet demand and smaller worst-10% gap,yes,"unmet 9.0% vs 16.4%, worst gap -240 vs -317, mean profit +9.8 points (Holm p=1.22e-05)"
+Workplace,H2  CG-ACI vs Raw quantiles: less unmet demand and smaller worst-10% gap,yes,"unmet 9.0% vs 11.2%, worst gap -240 vs -270, mean profit +1.7 points (Holm p=1)"
+Workplace,H2  CG-ACI vs Point + fixed margin: less unmet demand and smaller worst-10% gap,yes,"unmet 9.0% vs 19.9%, worst gap -240 vs -378, mean profit +25.1 points (Holm p=5.38e-13)"
+Workplace,H3  ACI covers better than split CQR after a 100% demand jump,yes,"ACI 89.2%, split CQR 86.6%, CG-ACI 84.8%"
+Workplace,H4  Defences recover more than half of the coverage lost to PGD (budget 20%),yes,"clean 90.9%, attacked 89.8%, defended 91.0%"
+Workplace,"H5  With less price-sensitive drivers than assumed, CG-ACI leaves less demand unmet than ACI",yes,"CG-ACI 14.8%, ACI 16.8%, split CQR 17.1%"
+UrbanEV,"H1  ACI within 3 points of the 90% target, raw quantiles under-cover by more than 3",yes,ACI 89.9%; Raw quantiles 85.9%; Split CQR 89.0%
+UrbanEV,H2  CG-ACI vs Point forecast: less unmet demand and smaller worst-10% gap,yes,"unmet 3.3% vs 11.3%, worst gap -30 vs -56, mean profit +8.8 points (Holm p=6.64e-14)"
+UrbanEV,H2  CG-ACI vs Q-learning (point): less unmet demand and smaller worst-10% gap,yes,"unmet 3.3% vs 4.0%, worst gap -30 vs -33, mean profit +1.6 points (Holm p=1.78e-11)"
+UrbanEV,H2  CG-ACI vs Raw quantiles: less unmet demand and smaller worst-10% gap,NO,"unmet 3.3% vs 3.8%, worst gap -30 vs -30, mean profit -0.1 points (Holm p=0.755)"
+UrbanEV,H2  CG-ACI vs Point + fixed margin: less unmet demand and smaller worst-10% gap,NO,"unmet 3.3% vs 2.0%, worst gap -30 vs -26, mean profit -0.5 points (Holm p=0.646)"
+UrbanEV,H3  ACI covers better than split CQR after a 100% demand jump,yes,"ACI 88.2%, split CQR 80.3%, CG-ACI 79.5%"
+UrbanEV,H4  Defences recover more than half of the coverage lost to PGD (budget 20%),yes,"clean 90.1%, attacked 58.0%, defended 89.9%"
+UrbanEV,"H5  With less price-sensitive drivers than assumed, CG-ACI leaves less demand unmet than ACI",yes,"CG-ACI 5.7%, ACI 9.8%, split CQR 10.1%"
