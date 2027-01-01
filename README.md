@@ -6,15 +6,15 @@ Code and result files for the paper "Calibrated to Charge: Safely learning drive
 | In the paper | Script | Results |
 |---|---|---|
 | Table 4 | `code/01_forecasts_and_bounds.ipynb` | `results/first_run_ten_seeds/` |
-| Tables 5, 6, 8; Figure 5 | `code/02_response_learning.ipynb` | `results/ten_seed_learning_run/` (files to be added) |
+| Tables 5, 6, 8; Figure 5 | `code/02_response_learning.ipynb` | `results/ten_seed_learning_run/` |
 | Figures 6, 7 (one seed) | `code/03_learning_path.py` | `results/checks/learning_path.pkl.xz` (unpack with `xz -d`) |
-| Tables 7 and 10 (ten seeds) | `code/11_ten_seed_checks.ipynb` (Kaggle, GPU) | `results/checks/robustness_summary_ten_seeds.csv` |
+| Tables 7 and 10 (ten seeds) | `code/11_ten_seed_checks.ipynb` (Kaggle, GPU) | `results/ten_seed_robustness_run/robustness_summary.csv` |
 | Earlier one-seed version of Table 7 (not in the paper) | `code/04_urbanev_without_filled_blocks.py` | `results/checks/urbanev_without_filled_blocks.csv` |
 | Checks in Section 6 | `code/05_theory_checks.py` | printed |
 | Table 9, Figure 8 | `code/06_palo_alto_replay.py` | `results/checks/palo_alto_*.csv`, `figure_8_data.csv` |
 | Section 8.8 | `code/07_urbanev_price_regression.py` | printed |
 | Earlier one-seed version of Table 10 (not in the paper) | `code/08_assumption_stress.py A` and `... B` | `results/checks/assumption_stress_*.csv` |
-| Table 11 (one seed) | `code/10_feeder_check.py results/checks/grid_load_one_seed.npz` | `results/checks/feeder_check.csv` |
+| Table 11 (ten seeds) | `code/10_feeder_check.py results/ten_seed_robustness_run/grid_load_workplace.npz results/ten_seed_robustness_run/grid_load_urbanev.npz` | `results/checks/feeder_check.csv` |
 | Starting values in Section 8.9 | `code/09_palo_alto_starting_values.py` | `results/checks/palo_alto_starting_values.csv` |
 
 `code/lib/` holds parts of notebook 02 that scripts 03, 04 and 08 reuse. The scripts that only draw the figures are not included; the data behind Figures 6, 7 and 8 are.
@@ -37,5 +37,5 @@ Versions in the ten-seed run of notebook 01: torch 2.11.0, lightgbm 4.6.0, numpy
 
 ## Known limits
 - The forecasts in `data/` come from shorter training than the ten-seed runs.
-- If NASA POWER cannot be reached, scripts 03, 04 and 08 use simulated solar output. Figures 6 and 7 and Table 11 in the paper were made that way.
-- `robustness_summary_ten_seeds.csv` was copied from the log of the Kaggle run. The full output files will be added.
+- If NASA POWER cannot be reached, scripts 03, 04 and 08 use simulated solar output. Figures 6 and 7 in the paper were made that way.
+- `results/ten_seed_robustness_run/` holds the output of notebook 11, except `forecasts_all_seeds.pkl` (30 MB), which the notebook makes again. The feeder loads are split into two files. `results/checks/robustness_summary_ten_seeds.csv` is a rounded copy of `robustness_summary.csv`, and `grid_load_one_seed.npz` belongs to an earlier one-seed version.
